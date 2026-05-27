@@ -5,12 +5,16 @@
 <h1 align="center">Shipwright</h1>
 
 <p align="center">
-  <strong>Launch QA skills for AI-built projects.</strong>
+  <strong>The launch dockyard for AI-built projects.</strong>
 </p>
 
 <p align="center">
-  Turn GitHub trends, rough ideas, vibe-coded apps, and agent output into repositories
+  Turn vibe-coded apps, rough ideas, GitHub trends, and agent output into repositories
   that strangers can install, trust, and actually use.
+</p>
+
+<p align="center">
+  🛠️ README proof · 🧪 Browser checks · 🚢 Launch readiness · 🛰️ Trend radar
 </p>
 
 <p align="center">
@@ -31,6 +35,19 @@
   <img alt="Skills" src="https://img.shields.io/badge/skills-10-c86b3c?style=flat-square" />
   <img alt="License" src="https://img.shields.io/github/license/aimonj0729-ai/shipwright?style=flat-square" />
 </p>
+
+> **Meme version**
+> `AI agent: "I shipped it."`
+> `Shipwright: "Cool. Let's see if it floats."`
+
+## Dockyard Vibe
+
+| Before Shipwright | After Shipwright |
+| --- | --- |
+| `Looks done on the screenshot` | Browser-opened, console-checked, mobile-tested evidence |
+| `README says install, nobody has tried it` | First-time-user install path with friction called out |
+| `The agent says complete` | Fake-complete buttons, TODOs, and missing verification exposed |
+| `A trending repo looks exciting` | A sharper product angle with risks, wedge, and next patch |
 
 ---
 
